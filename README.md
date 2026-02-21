@@ -20,7 +20,7 @@ The app temporarily patches the macOS eligibility database so the system treats 
 
 ## Installation
 
-1. Open `iPhone Mirroring for EU.dmg` and drag the app into **Applications**
+1. Open `iPhone-Mirroring-for-EU.dmg` and drag the app into **Applications**
 2. Go to **System Settings > Privacy & Security > Full Disk Access** and add **iPhone Mirroring**
 3. *(Recommended)* Double-click `enable-touchid-for-sudo.command` to allow Touch ID for sudo prompts, so you don't have to type your password on every launch
 
@@ -52,7 +52,7 @@ create-dmg \
   --icon-size 100 \
   --icon "iPhone Mirroring.app" 150 200 \
   --app-drop-link 450 200 \
-  "iPhone Mirroring for EU.dmg" \
+  "iPhone-Mirroring-for-EU.dmg" \
   "iPhone Mirroring.app"
 ```
 
